@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richard Hamilton | Exposición MoMA</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="cursor-dot" id="cursor"></div>
+
+    <nav class="moma-nav">
+        <div class="nav-left" style="display: flex; align-items: center; white-space: nowrap;">
+            <span class="logo" style="font-weight: 800; font-size: 1.5rem; margin-right: 15px;">MoMA</span>
+            <span class="separator" style="font-weight: 300; margin-right: 15px;">|</span>
+            <span class="exhibit-title" style="font-weight: 500; letter-spacing: 0.5px;">Richard Hamilton</span>
+        </div>
+        
+        <ul class="nav-links">
+            <li><button class="nav-btn active" data-target="home">Inicio</button></li>
+            <li><button class="nav-btn" data-target="biografia">Biografía</button></li>
+            <li><button class="nav-btn" data-target="obras">Obras</button></li>
+            <li><button class="nav-btn" data-target="exposiciones">Agenda</button></li>
+            <li><button class="nav-btn" data-target="recursos">Recursos</button></li>
+        </ul>
+        
+        <div class="tickets-btn">
+            <a href="https://www.moma.org/visit/" target="_blank">Entradas</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <section id="home" class="tab-content active">
+            <div class="video-container">
+                <video autoplay muted loop playsinline class="hero-video" id="mainVideo">
+                    <source src="video/hamilton_ai.mp4" type="video/mp4">
+                </video>
+                
+                <div class="hero-overlay">
+                    <h1 class="fade-in">EL PADRE<br>DEL POP ART</h1>
+                </div>
+
+                <div class="video-controls-panel">
+                    <button id="muteBtn" class="control-btn">SONIDO: OFF</button>
+                    <input type="range" id="volumeSlider" min="0" max="1" step="0.1" value="0">
+                </div>
+            </div>
+            
+            <div class="intro-text">
+                <h2>"Esto es el mañana"</h2>
+                <p>Richard Hamilton desmanteló las barreras entre la alta cultura y el consumismo, sentando las bases del arte contemporáneo.</p>
+            </div>
+        </section>
+
+        <section id="biografia" class="tab-content">
+            <div class="bio-container">
+                <div class="bio-header">
+                    <h2>Richard Hamilton<br><span class="light-text">(1922–2011)</span></h2>
+                </div>
+
+                <div class="audio-station-wrapper">
+                    <div class="audio-box">
+                        <span class="audio-label">AUDIO GUÍA — TRACK 01</span>
+                        <blockquote class="audio-quote">
+                            "El Arte Pop es: Popular, transitorio, prescindible, de bajo coste, producido en masa, joven, ingenioso, sexy, efectista, glamuroso y un gran negocio."
+                        </blockquote>
+                        <div class="player-interface">
+                            <p class="instruction">Resumen del Arte Pop:</p>
+                            <audio controls class="custom-audio">
+                                <source src="audio/quote.mp3" type="audio/mpeg">
+                                Tu navegador no soporta el audio.
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bio-content-grid">
+                    <div class="bio-column">
+                        <h3>1. Los Orígenes y la Técnica</h3>
+                        <p>Nacido en Londres en una familia humilde, Hamilton dejó la escuela a los 14 años para trabajar en una firma de componentes eléctricos. Esta experiencia temprana con el dibujo técnico industrial fue crucial: le enseñó a valorar la precisión mecánica frente a la pincelada expresiva del arte tradicional.</p>
+                        <p>Posteriormente ingresó en la <em>Royal Academy Schools</em>, de donde fue expulsado por "no aprovechar la instrucción", un acto de rebeldía que presagiaba su ruptura con el academicismo.</p>
+                    </div>
+                    
+                    <div class="bio-column">
+                        <h3>2. El Independent Group y Duchamp</h3>
+                        <p>En los años 50, fundó el <strong>Independent Group</strong>. Mientras el mundo del arte miraba al expresionismo abstracto, Hamilton miraba a las tostadoras, los coches y el cine de Hollywood. Entendió que la cultura visual moderna no estaba en los museos, sino en las revistas.</p>
+                        <p>Su mayor obsesión intelectual fue <strong>Marcel Duchamp</strong>. Hamilton dedicó años a reconstruir <em>"El Gran Vidrio"</em> de Duchamp para una retrospectiva en la Tate, un ejercicio de devoción técnica que consolidó su enfoque cerebral del arte.</p>
+                    </div>
+
+                    <div class="bio-column">
+                        <h3>3. Icono Cultural y Político</h3>
+                        <p>Hamilton no fue solo un observador; fue parte de la cultura pop. En 1968, diseñó la portada del <em>White Album</em> de <strong>The Beatles</strong>, creando el contraste absoluto (blanco puro) frente a la psicodelia colorida de la época.</p>
+                        <p>En sus últimas décadas, su obra se tornó profundamente política. Su serie sobre "The Citizen" (1981-83) retrató a los prisioneros del IRA en huelga de suciedad, demostrando que el Pop Art también podía abordar el conflicto social y el dolor humano.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="obras" class="tab-content">
+            <div class="gallery-container">
+                <div class="gallery-info">
+                    <h2>Obras Maestras</h2>
+                    <p>Navegación de archivo.</p>
+                </div>
+                <div class="carousel">
+                    <button class="nav-arrow prev" onclick="moveSlide(-1)">&#8592;</button>
+                    <div class="slides-container">
+                        <div class="slide active-slide">
+                            <img src="images/work1.jpg" alt="Just what is it...">
+                            <div class="work-details">
+                                <h3>Just what is it that makes today's homes...?</h3>
+                                <p>1956. Collage. Kunsthalle Tübingen.</p>
+                                <p class="desc">Considerada la primera obra de Pop Art de la historia.</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="images/work2.jpg" alt="Swingeing London">
+                            <div class="work-details">
+                                <h3>Swingeing London 67</h3>
+                                <p>1968. Acrílico. Tate Modern.</p>
+                                <p class="desc">Mick Jagger arrestado. Fusión de pintura y fotografía de prensa.</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="images/work3.jpg" alt="The State">
+                            <div class="work-details">
+                                <h3>The Citizen</h3>
+                                <p>1983. Óleo sobre lienzo. Tate.</p>
+                                <p class="desc">La faceta política de Hamilton sobre el conflicto de Irlanda del Norte.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="nav-arrow next" onclick="moveSlide(1)">&#8594;</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="exposiciones" class="tab-content">
+            <div class="agenda-container">
+                <h2>Calendario Global</h2>
+                <ul class="exhibition-list">
+                    <li class="exhibition-item">
+                        <span class="date">OCT 2026 – ENE 2027</span>
+                        <div class="ex-info">
+                            <h3>Hamilton: Retrospectiva Total</h3>
+                            <p>Museo Reina Sofía, Madrid</p>
+                        </div>
+                        <a href="https://www.museoreinasofia.es" target="_blank" class="arrow-link">Info &#8599;</a>
+                    </li>
+                    <li class="exhibition-item">
+                        <span class="date">MAR 2027 – JUN 2027</span>
+                        <div class="ex-info">
+                            <h3>Pop Art Origins</h3>
+                            <p>Tate Modern, Londres</p>
+                        </div>
+                        <a href="https://www.tate.org.uk" target="_blank" class="arrow-link">Info &#8599;</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="recursos" class="tab-content">
+            <div class="resources-container">
+                <h2>Archivos Digitales</h2>
+                <div class="resources-grid">
+                    <a href="https://www.moma.org/artists/2481" target="_blank" class="resource-card hover-trigger">
+                        <h3>Colección MoMA</h3>
+                        <p>154 obras catalogadas.</p>
+                    </a>
+                    <a href="https://www.tate.org.uk/art/artists/richard-hamilton-1244" target="_blank" class="resource-card hover-trigger">
+                        <h3>Tate Archives</h3>
+                        <p>Ensayos y bocetos.</p>
+                    </a>
+                    <a href="https://gagosian.com/artists/richard-hamilton/" target="_blank" class="resource-card hover-trigger">
+                        <h3>Gagosian</h3>
+                        <p>Representación comercial.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Proyecto Educativo. Estilo visual basado en MoMA.org</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
